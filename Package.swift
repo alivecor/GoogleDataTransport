@@ -29,17 +29,17 @@ let package = Package(
   dependencies: [
     .package(
       name: "nanopb",
-      url: "https://github.com/firebase/nanopb.git",
+      url: "https://github.com/alivecor/nanopb.git",
       "2.30908.0" ..< "2.30911.0"
     ),
     .package(
       name: "Promises",
-      url: "https://github.com/google/promises.git",
+      url: "https://github.com/alivecor/promises.git",
       "1.2.8" ..< "3.0.0"
     ),
     .package(
       name: "GoogleUtilities",
-      url: "https://github.com/google/GoogleUtilities.git",
+      url: "https://github.com/alivecor/GoogleUtilities.git",
       "7.2.1" ..< "8.0.0"
     ),
   ],
